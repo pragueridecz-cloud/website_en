@@ -167,7 +167,7 @@ export default function Hero() {
     <div ref={overlayRef}>
       <iframe
         id="nll-widget-frame"
-        src="https://taxisaas-widget.vercel.app/widget.html?proxy=https%3A%2F%2Fadmin.naletistelevne.cz%2Fapi%2Fflight-status&lang=en"
+        src="https://taxisaas-widget.vercel.app/widget.html?proxy=https%3A%2F%2Fadmin.naletistelevne.cz%2Fapi%2Fflight-status&lang=en&source=pat"
         frameBorder="0"
         title="Booking form"
         scrolling="no"
@@ -223,7 +223,7 @@ export default function Hero() {
           {/* H1 for SEO / screen readers only — visually hidden */}
           <h1 className="sr-only">Affordable transport to/from Prague Airport</h1>
           <iframe
-            src="https://taxisaas-widget.vercel.app/widget.html?proxy=https%3A%2F%2Fadmin.naletistelevne.cz%2Fapi%2Fflight-status&lang=en"
+            src="https://taxisaas-widget.vercel.app/widget.html?proxy=https%3A%2F%2Fadmin.naletistelevne.cz%2Fapi%2Fflight-status&lang=en&source=pat"
             frameBorder="0"
             title="Booking form"
             style={{
